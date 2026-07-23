@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Стеклянная дверь</title>
+    <style>
+        /* Немного стилей, чтобы было красиво */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        .header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 15px 0;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+        .header h1 {
+            margin: 0;
+            font-weight: 300;
+            letter-spacing: 3px;
+        }
+        .nav {
+            background-color: #34495e;
+            overflow: hidden;
+            text-align: center;
+            padding: 10px 0;
+        }
+        .nav a {
+            display: inline-block;
+            color: white;
+            text-align: center;
+            padding: 14px 20px;
+            text-decoration: none;
+            font-size: 18px;
+            margin: 0 5px;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+        .nav a:hover {
+            background-color: #1abc9c;
+            color: white;
+        }
+        .content {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 20px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+        }
+        .content h2 {
+            color: #2c3e50;
+            border-bottom: 2px solid #1abc9c;
+            padding-bottom: 10px;
+        }
+        .content p {
+            line-height: 1.8;
+        }
+        .content .character {
+            background-color: #f8f9fa;
+            border-left: 4px solid #1abc9c;
+            padding: 10px 15px;
+            margin: 10px 0;
+            border-radius: 4px;
+        }
+        .footer {
+            text-align: center;
+            padding: 20px;
+            color: #7f8c8d;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>Стеклянная дверь</h1>
+    </div>
+
+    <div class="nav">
+        <a href="/">Творчество</a>
+        <a href="/idea">Описание и идея тома</a>
+        <a href="/chapters">Название, описание глав</a>
+    </div>
+
+    <div class="content">
+        <!-- Сюда будет вставляться текст из Python -->
+        {{ content|safe }}
+    </div>
+
+    <div class="footer">
+        <p>© 2026 Все права защищены</p>
+    </div>
+
+</body>
+</html>
